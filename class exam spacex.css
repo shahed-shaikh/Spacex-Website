@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Cookie&family=Edu+NSW+ACT+Hand+Pre:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Italianno&family=Meie+Script&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Pirata+One&family=Playwrite+IN:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&family=UnifrakturMaguntia&display=swap');
+
+body{
+	margin:0;
+	padding:0;
+	background-color:black;
+}
+
+nav{
+	display:flex;
+	align-items:center;
+	gap:1%;
+	color:white;
+	margin-top:2%;
+	width:100%;
+	margin-bottom:2%;
+	font-weight:bold;
+	position:absolute;
+	z-index:1;
+
+	
+}
+.text-img{
+	font-size:22px;
+	letter-spacing:3px;
+	margin-left:4%;
+}
+.navbar-div{
+	display:flex;
+	gap:4%;
+	width:60%;
+	margin-left:2%;
+	font-size:14px;
+}
+.box-div{
+	border:3px solid #404149;
+	font-size:12px;
+	letter-spacing:1px;
+	padding:5px;
+	height:20px;
+	border-radius:3px;
+	margin-left:3%;
+	width:15%;
+}
+.video{
+	object-fit:cover;
+	height:100%;
+	width:100%;
+}
+.UPCOMING{
+	margin-top:5px;
+	
+}
+
+.img-div{
+	position:relative;
+}
+.img{
+	height:650px;
+	width:100%;
+}
+.text-div{
+	position:absolute;
+	color:white;
+	top:35%;
+	left:4%;
+}
+.font{
+	font-size:50px;
+	font-weight:bold;
+	font-family: "Open Sans", sans-serif;
+	font-optical-sizing: auto;
+	font-style: normal;
+}
+.mission{
+	background-color:#00000080;
+	transition: color .5s cubic-bezier(.19, 1, .22, 1);
+	color:white;
+	padding:2.4%;
+	cursor:pointer;
+	margin-top:5%;
+	border:1px solid #f0f0fa59;
+	border-radius:4px;
+}
+
+.mission:hover{
+	background-color:#F0F0FA;
+	color:black;
+	border:none;
+}
+.hover{
+	background-color:#F0F0FA;
+	color:black;
+	border:none;
+}
+.hover{
+	background-color:#F0F0FA;
+	color:black;
+	border:none;
+}
+footer{
+	display:flex;
+	align-items:center;
+	justify-content:space-between;
+	margin-bottom:2%;
+	margin-top:1%;
+}
+
+.icon{
+	background-color:#181819;
+	color:#EBEBF5;
+	width:17px;
+	height:18px;
+	padding:10px;
+	border-radius:50%;
+	margin-left:5%;
+}
+.footer-text{
+	display:flex;
+	gap:8%;
+	color:white;
+	width:450px;
+	font-size:13px;	
+}
+.space{
+	color:white;
+	font-size:13px;
+	margin-right:3%;
+}
+
+
+
+
+
+
+
+
